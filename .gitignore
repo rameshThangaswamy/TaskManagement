@@ -1,0 +1,5 @@
+# Ignore the dependencies folder
+/node_modules
+
+# Ignore environment variables file
+.env
